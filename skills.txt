@@ -1,0 +1,208 @@
+Python
+Java
+JavaScript
+TypeScript
+C
+C++
+C#
+Go
+Rust
+Ruby
+PHP
+Swift
+Kotlin
+Scala
+R
+MATLAB
+Perl
+Bash
+Shell Scripting
+HTML
+CSS
+SASS
+SCSS
+React
+React Native
+Angular
+Vue
+Vue.js
+Next.js
+Node.js
+Express
+Django
+Flask
+FastAPI
+Spring
+Spring Boot
+Laravel
+Ruby on Rails
+ASP.NET
+jQuery
+Bootstrap
+Tailwind
+Redux
+GraphQL
+REST
+REST API
+SOAP
+gRPC
+WebSockets
+MySQL
+PostgreSQL
+MongoDB
+SQLite
+Oracle
+SQL Server
+Redis
+Cassandra
+DynamoDB
+Elasticsearch
+Firebase
+Supabase
+Neo4j
+SQL
+NoSQL
+AWS
+Azure
+GCP
+Google Cloud
+Heroku
+DigitalOcean
+Docker
+Kubernetes
+Jenkins
+GitHub Actions
+GitLab CI
+Terraform
+Ansible
+CI/CD
+Linux
+Unix
+Windows Server
+Nginx
+Apache
+Machine Learning
+Deep Learning
+Artificial Intelligence
+NLP
+Natural Language Processing
+Computer Vision
+Reinforcement Learning
+Data Science
+Data Analysis
+Data Engineering
+Data Visualization
+TensorFlow
+PyTorch
+Keras
+Scikit-learn
+Pandas
+NumPy
+SciPy
+Matplotlib
+Seaborn
+Plotly
+OpenCV
+spaCy
+NLTK
+Hugging Face
+Transformers
+BERT
+GPT
+LangChain
+LLM
+Large Language Models
+Sentence Transformers
+Streamlit
+Gradio
+Flask
+FastAPI
+Power BI
+Tableau
+Excel
+Advanced Excel
+Google Sheets
+Looker
+QlikView
+Hadoop
+Spark
+PySpark
+Kafka
+Airflow
+Databricks
+Snowflake
+BigQuery
+ETL
+Data Warehousing
+Git
+GitHub
+GitLab
+Bitbucket
+Jira
+Confluence
+Slack
+Notion
+Trello
+Figma
+Adobe XD
+Photoshop
+Illustrator
+Canva
+Postman
+Swagger
+VS Code
+IntelliJ
+PyCharm
+Eclipse
+Android
+iOS
+Flutter
+React Native
+Xamarin
+Unity
+Unreal Engine
+Blender
+Selenium
+Cypress
+Jest
+Pytest
+JUnit
+Mocha
+Chai
+TestNG
+Cucumber
+Agile
+Scrum
+Kanban
+Waterfall
+DevOps
+MLOps
+Object Oriented Programming
+OOP
+Data Structures
+Algorithms
+System Design
+Microservices
+Monolithic
+Serverless
+Blockchain
+Ethereum
+Solidity
+Web3
+Cybersecurity
+Ethical Hacking
+Penetration Testing
+Networking
+TCP/IP
+DNS
+HTTP
+HTTPS
+OAuth
+JWT
+Encryption
+Communication
+Leadership
+Teamwork
+Problem Solving
+Critical Thinking
+Time Management

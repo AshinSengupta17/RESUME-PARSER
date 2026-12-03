@@ -1,0 +1,25 @@
+{
+  "name": "Machine Learning",
+  "email": "john.doe@gmail.com",
+  "phone": "+91 9876543210",
+  "skills": [
+    "AWS",
+    "Docker",
+    "Machine Learning",
+    "NLP",
+    "Python",
+    "SQL",
+    "spaCy"
+  ],
+  "education": [
+    "B.Tech in Computer Science, IIT Delhi, 2023"
+  ],
+  "experience": [
+    "AWS",
+    "Computer Science",
+    "Google",
+    "NLP",
+    "Python",
+    "SQL"
+  ]
+}
